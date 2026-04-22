@@ -1,0 +1,22 @@
+{
+  "short_name": "Calculadora",
+  "name": "Calculadora",
+  "description": "Calculadora personalizada de Alex",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "icono.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#d8c8c8",
+  "theme_color": "#000000"
+}
